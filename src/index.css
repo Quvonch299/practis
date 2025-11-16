@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
 
-.Header{
-  background: url(./Headerbg.png) no-repeat center;
+.header{
+  background: url(./Headerbg.png) no-repeat center/cover;
 }

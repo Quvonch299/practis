@@ -6,7 +6,7 @@ export default function Header() {
   return (
     <div >
         <Navbar/>
-        <div className='Header'>
+        <div className='header'>
 
         <Hero/>
         </div>
