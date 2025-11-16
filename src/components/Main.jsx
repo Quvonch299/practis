@@ -6,6 +6,7 @@ import Section4 from '../Home/Section4'
 import Section5 from '../Home/Section5'
 import Section6 from '../Home/Section6'
 import Section7 from '../Home/Section7'
+import Section8 from '../Home/Section8'
 
 export default function Main() {
   return (
@@ -16,7 +17,8 @@ export default function Main() {
         <Section4/>
         <Section5/>
         <Section6/> 
-        <Section7/> 
+        <Section7/>
+        <Section8/>
     </div>
   )
 }

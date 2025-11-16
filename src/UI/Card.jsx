@@ -4,7 +4,7 @@ import { TbClockHour12 } from 'react-icons/tb'
 
 export default function Card() {
   return (
-    <div className='bg-[#FFFFFF] shadow  p- w-[368px] rounded-[6px]  '>
+    <div className='bg-[#FFFFFF] shadow  p- w-[368px] rounded-[6px] overflow-hidden '>
         <div className=' w-full   relative mb-[24px]' >
             <img src="./Position.png" alt=""/>
                 <div className=' absolute top-0 left-0 p-2 bg-[#086CF9] w-[65px] h-[62px] flex flex-col justify-center items-center text-white'>
