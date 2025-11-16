@@ -24,18 +24,12 @@ export default function Footer() {
                 <div>
                     <h2 className="text-xl font-semibold mb-3">Feature Links</h2>
                     <ul className="space-y-2 text-gray-700 text-sm">
-                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />
-                            About Us</li>
-                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />
-                            Graduation</li>
-                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />
-                            Scholarship</li>
-                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />
-                            Admissions</li>
-                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />
-                            International</li>
-                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />
-                            Events</li>
+                        <li className="flex items-center gap-2"><MdOutlineNavigateNext /> About Us</li>
+                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />Graduation</li>
+                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />Scholarship</li>
+                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />Admissions</li>
+                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />International</li>
+                        <li className="flex items-center gap-2"><MdOutlineNavigateNext />Events</li>
                     </ul>
                 </div>
 
